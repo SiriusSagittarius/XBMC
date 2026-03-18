@@ -1,0 +1,28 @@
+# --- Android Studio & Build ---
+/build/
+.gradle/
+/app/build/
+local.properties
+
+# --- C++ / CMake ---
+cmake-build-debug/
+cmake-build-release/
+.cxx/
+
+# --- Sicherheit / Keys (Ganz wichtig!) ---
+*.jks
+*.keystore
+*.p12
+*.key
+key.properties
+google-services.json
+
+# --- Python (für deine Kodi Skripte) ---
+__pycache__/
+*.pyc
+
+# --- IDE Einstellungen ---
+.idea/
+.vscode/
+*.iml
+.DS_Store
